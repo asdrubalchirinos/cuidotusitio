@@ -801,7 +801,7 @@ blockquote p {
   transform: none;
 }
 
-.section.reveal {
+html.js .section.reveal {
   opacity: 0;
   transform: translateY(0.85rem);
   transition:
@@ -809,7 +809,7 @@ blockquote p {
     transform 700ms var(--ease);
 }
 
-.section.reveal.is-visible {
+html.js .section.reveal.is-visible {
   opacity: 1;
   transform: none;
 }
@@ -823,7 +823,7 @@ blockquote p {
     transition: none;
   }
 
-  .section.reveal {
+  html.js .section.reveal {
     opacity: 1;
     transform: none;
     transition: none;
